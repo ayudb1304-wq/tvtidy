@@ -7745,7 +7745,7 @@
   {
     "id": "com.google.android.katniss",
     "seen_on_model_count": 144,
-    "kept_on_model_count": 109,
+    "kept_on_model_count": 110,
     "category": "preinstalled_app",
     "category_source": "override",
     "safe_to_disable": "caution",
@@ -7882,7 +7882,7 @@
   {
     "id": "com.google.android.partnersetup",
     "seen_on_model_count": 195,
-    "kept_on_model_count": 17,
+    "kept_on_model_count": 18,
     "category": "telemetry",
     "category_source": "override",
     "safe_to_disable": "yes",
@@ -8005,7 +8005,7 @@
   {
     "id": "com.google.android.tts",
     "seen_on_model_count": 41,
-    "kept_on_model_count": 15,
+    "kept_on_model_count": 16,
     "category": "preinstalled_app",
     "category_source": "override",
     "safe_to_disable": "caution",
@@ -8235,7 +8235,7 @@
   {
     "id": "com.google.android.youtube.tv",
     "seen_on_model_count": 21,
-    "kept_on_model_count": 34,
+    "kept_on_model_count": 35,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -11747,9 +11747,9 @@
   },
   {
     "id": "com.mediatek.backgrounddetection",
-    "seen_on_model_count": 4,
-    "kept_on_model_count": 3,
-    "category": "telemetry",
+    "seen_on_model_count": 1,
+    "kept_on_model_count": 6,
+    "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
     "description": "Unverified",
@@ -15541,7 +15541,7 @@
   {
     "id": "com.sony.dtv.QuickSetupCustomizer",
     "seen_on_model_count": 5,
-    "kept_on_model_count": 0,
+    "kept_on_model_count": 1,
     "category": "ads",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -15589,7 +15589,7 @@
   {
     "id": "com.sony.dtv.assistantadapter",
     "seen_on_model_count": 6,
-    "kept_on_model_count": 2,
+    "kept_on_model_count": 3,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -15680,7 +15680,7 @@
   {
     "id": "com.sony.dtv.b2b.ipcontrolsettings",
     "seen_on_model_count": 2,
-    "kept_on_model_count": 0,
+    "kept_on_model_count": 1,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -16002,7 +16002,7 @@
   {
     "id": "com.sony.dtv.customersupport.provider.res",
     "seen_on_model_count": 1,
-    "kept_on_model_count": 0,
+    "kept_on_model_count": 1,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -16483,7 +16483,7 @@
   {
     "id": "com.sony.dtv.notificationcenter",
     "seen_on_model_count": 4,
-    "kept_on_model_count": 0,
+    "kept_on_model_count": 1,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -16738,7 +16738,7 @@
   {
     "id": "com.sony.dtv.serviceinformation",
     "seen_on_model_count": 3,
-    "kept_on_model_count": 0,
+    "kept_on_model_count": 1,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -16805,7 +16805,7 @@
   {
     "id": "com.sony.dtv.smartmediaapp",
     "seen_on_model_count": 7,
-    "kept_on_model_count": 5,
+    "kept_on_model_count": 6,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -17052,7 +17052,7 @@
   {
     "id": "com.sony.dtv.voicesearch",
     "seen_on_model_count": 4,
-    "kept_on_model_count": 2,
+    "kept_on_model_count": 3,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -17516,7 +17516,7 @@
   {
     "id": "com.tcl.airplay2",
     "seen_on_model_count": 6,
-    "kept_on_model_count": 12,
+    "kept_on_model_count": 13,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -18060,6 +18060,7 @@
     "upstream_notes": [
       "TCL TIAS background service",
       "TCL TIAS background analytics service",
+      "TCL TIAS background service; also Live TV's HbbTV, which the 43T69C",
       "TCL source/HbbTV overlay; the Source key still works without it here"
     ]
   },
