@@ -1,29 +1,12 @@
 {
-  "from_commit": "be6087056a1c7d4f08f3f1cc778d92374d86ef27",
-  "to_commit": "3de030ded68a046cd45a79aab9e53fb031ce639b",
-  "models_added": [],
+  "from_commit": "3de030ded68a046cd45a79aab9e53fb031ce639b",
+  "to_commit": "c8568fd4e41bbf9504ca1763273d8a218d657a83",
+  "models_added": [
+    "bpl-32h-e5341",
+    "hisense-40e2f",
+    "hisense-55d3kh",
+    "kivi-43u740nb"
+  ],
   "models_removed": [],
-  "packages_changed": [
-    {
-      "slug": "tcl-55c745",
-      "added": [],
-      "removed": [
-        "com.mediatek.backgrounddetection"
-      ]
-    },
-    {
-      "slug": "tcl-g08-au-android12",
-      "added": [],
-      "removed": [
-        "com.mediatek.backgrounddetection"
-      ]
-    },
-    {
-      "slug": "tcl-g08-eu-android12",
-      "added": [],
-      "removed": [
-        "com.mediatek.backgrounddetection"
-      ]
-    }
-  ]
+  "packages_changed": []
 }

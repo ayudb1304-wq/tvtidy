@@ -75,6 +75,11 @@
     "model_count": 1
   },
   {
+    "slug": "bpl",
+    "display_name": "BPL",
+    "model_count": 1
+  },
+  {
     "slug": "btv",
     "display_name": "BTV",
     "model_count": 2
@@ -232,7 +237,7 @@
   {
     "slug": "hisense",
     "display_name": "Hisense",
-    "model_count": 19
+    "model_count": 21
   },
   {
     "slug": "hitachi",
@@ -297,6 +302,11 @@
   {
     "slug": "karbonn",
     "display_name": "Karbonn",
+    "model_count": 1
+  },
+  {
+    "slug": "kivi",
+    "display_name": "KIVI",
     "model_count": 1
   },
   {
