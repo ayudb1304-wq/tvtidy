@@ -1,12 +1,23 @@
 {
-  "from_commit": "3de030ded68a046cd45a79aab9e53fb031ce639b",
-  "to_commit": "c8568fd4e41bbf9504ca1763273d8a218d657a83",
+  "from_commit": "c8568fd4e41bbf9504ca1763273d8a218d657a83",
+  "to_commit": "b3ba652f81ef752d45ac93a950dd9256a09b3ada",
   "models_added": [
-    "bpl-32h-e5341",
-    "hisense-40e2f",
-    "hisense-55d3kh",
-    "kivi-43u740nb"
+    "benq-gp520",
+    "dangbei-atom",
+    "homatics-box-4k-v2",
+    "philips-75pus8303",
+    "supersonic-sc-4350gtv",
+    "tcl-43p7l",
+    "tcl-55c765"
   ],
   "models_removed": [],
-  "packages_changed": []
+  "packages_changed": [
+    {
+      "slug": "amazon-fire-tv-stick-4k-2023",
+      "added": [],
+      "removed": [
+        "com.amazon.ftvspatial"
+      ]
+    }
+  ]
 }

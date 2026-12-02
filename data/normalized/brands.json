@@ -67,7 +67,7 @@
   {
     "slug": "benq",
     "display_name": "BenQ",
-    "model_count": 6
+    "model_count": 7
   },
   {
     "slug": "bgh",
@@ -127,6 +127,11 @@
   {
     "slug": "daewoo",
     "display_name": "Daewoo",
+    "model_count": 1
+  },
+  {
+    "slug": "dangbei",
+    "display_name": "Dangbei",
     "model_count": 1
   },
   {
@@ -243,6 +248,11 @@
     "slug": "hitachi",
     "display_name": "Hitachi",
     "model_count": 2
+  },
+  {
+    "slug": "homatics",
+    "display_name": "Homatics",
+    "model_count": 1
   },
   {
     "slug": "home",
@@ -462,7 +472,7 @@
   {
     "slug": "philips",
     "display_name": "Philips",
-    "model_count": 25
+    "model_count": 26
   },
   {
     "slug": "polytron",
@@ -590,9 +600,14 @@
     "model_count": 1
   },
   {
+    "slug": "supersonic",
+    "display_name": "Supersonic",
+    "model_count": 1
+  },
+  {
     "slug": "tcl",
     "display_name": "TCL",
-    "model_count": 92
+    "model_count": 94
   },
   {
     "slug": "td-systems",
