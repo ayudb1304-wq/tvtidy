@@ -1,22 +1,23 @@
 {
-  "from_commit": "c8568fd4e41bbf9504ca1763273d8a218d657a83",
-  "to_commit": "b3ba652f81ef752d45ac93a950dd9256a09b3ada",
+  "from_commit": "b3ba652f81ef752d45ac93a950dd9256a09b3ada",
+  "to_commit": "4f3576552871be4485e3e093220687adbc576028",
   "models_added": [
-    "benq-gp520",
-    "dangbei-atom",
-    "homatics-box-4k-v2",
-    "philips-75pus8303",
-    "supersonic-sc-4350gtv",
-    "tcl-43p7l",
-    "tcl-55c765"
+    "benq-e65-730",
+    "jvc-lt-39vah3055",
+    "mecool-km2",
+    "metz-40mtc6120z",
+    "philips-24na-4k",
+    "walton-gsmart-2ktv",
+    "wimius-g2",
+    "xiaomi-mi-4k-laser-projector-150"
   ],
   "models_removed": [],
   "packages_changed": [
     {
-      "slug": "amazon-fire-tv-stick-4k-2023",
+      "slug": "tcl-75p635",
       "added": [],
       "removed": [
-        "com.amazon.ftvspatial"
+        "com.tcl.suspension"
       ]
     }
   ]

@@ -67,7 +67,7 @@
   {
     "slug": "benq",
     "display_name": "BenQ",
-    "model_count": 7
+    "model_count": 8
   },
   {
     "slug": "bgh",
@@ -302,7 +302,7 @@
   {
     "slug": "jvc",
     "display_name": "JVC",
-    "model_count": 7
+    "model_count": 8
   },
   {
     "slug": "kalley",
@@ -382,7 +382,7 @@
   {
     "slug": "mecool",
     "display_name": "MECOOL",
-    "model_count": 1
+    "model_count": 2
   },
   {
     "slug": "mediatek",
@@ -392,7 +392,7 @@
   {
     "slug": "metz",
     "display_name": "Metz",
-    "model_count": 1
+    "model_count": 2
   },
   {
     "slug": "motorola",
@@ -472,7 +472,7 @@
   {
     "slug": "philips",
     "display_name": "Philips",
-    "model_count": 26
+    "model_count": 27
   },
   {
     "slug": "polytron",
@@ -705,8 +705,18 @@
     "model_count": 3
   },
   {
+    "slug": "walton",
+    "display_name": "Walton",
+    "model_count": 1
+  },
+  {
     "slug": "wanbo",
     "display_name": "Wanbo",
+    "model_count": 1
+  },
+  {
+    "slug": "wimius",
+    "display_name": "WiMiUS",
     "model_count": 1
   },
   {
@@ -722,6 +732,6 @@
   {
     "slug": "xiaomi",
     "display_name": "Xiaomi",
-    "model_count": 46
+    "model_count": 47
   }
 ]

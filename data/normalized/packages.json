@@ -473,7 +473,7 @@
   },
   {
     "id": "android.autoinstalls.config.skyworth",
-    "seen_on_model_count": 5,
+    "seen_on_model_count": 6,
     "kept_on_model_count": 0,
     "category": "preinstalled_app",
     "category_source": "heuristic",
@@ -482,7 +482,8 @@
     "excluded_reason": null,
     "upstream_notes": [
       "Play Auto Installs config for preloaded apps",
-      "Skyworth OEM partner configuration"
+      "Skyworth OEM partner configuration",
+      "partner app auto-installer config"
     ]
   },
   {
@@ -629,7 +630,7 @@
   },
   {
     "id": "android.autoinstalls.config.xiaomi",
-    "seen_on_model_count": 1,
+    "seen_on_model_count": 2,
     "kept_on_model_count": 0,
     "category": "telemetry",
     "category_source": "heuristic",
@@ -763,7 +764,7 @@
   },
   {
     "id": "azan.android.av.sharp.co.jp",
-    "seen_on_model_count": 1,
+    "seen_on_model_count": 2,
     "kept_on_model_count": 0,
     "category": "telemetry",
     "category_source": "heuristic",
@@ -771,6 +772,7 @@
     "description": "Unverified",
     "excluded_reason": null,
     "upstream_notes": [
+      "Sharp \"Azan\" prayer-time player (/product/app/SERD_Azan_player)",
       "preloaded Azan app"
     ]
   },
@@ -876,7 +878,7 @@
   },
   {
     "id": "cn.formovie.fengos.usermanual",
-    "seen_on_model_count": 1,
+    "seen_on_model_count": 2,
     "kept_on_model_count": 0,
     "category": "ads",
     "category_source": "heuristic",
@@ -1024,7 +1026,7 @@
   },
   {
     "id": "com.Smartdevice.emanual",
-    "seen_on_model_count": 29,
+    "seen_on_model_count": 32,
     "kept_on_model_count": 1,
     "category": "preinstalled_app",
     "category_source": "heuristic",
@@ -1035,7 +1037,8 @@
       "on-screen manual",
       "on-screen manual (E-Manual)",
       "on-screen e-manual",
-      "Built-in electronic user manual"
+      "Built-in electronic user manual",
+      "e-manual"
     ]
   },
   {
@@ -1124,7 +1127,7 @@
   {
     "id": "com.airoha.ble.ota",
     "seen_on_model_count": 3,
-    "kept_on_model_count": 0,
+    "kept_on_model_count": 1,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -1328,7 +1331,7 @@
   {
     "id": "com.amazon.amazonvideo.livingroom",
     "seen_on_model_count": 67,
-    "kept_on_model_count": 66,
+    "kept_on_model_count": 68,
     "category": "preinstalled_app",
     "category_source": "override",
     "safe_to_disable": "caution",
@@ -3110,7 +3113,7 @@
   },
   {
     "id": "com.android.adservices.api",
-    "seen_on_model_count": 92,
+    "seen_on_model_count": 96,
     "kept_on_model_count": 7,
     "category": "ads",
     "category_source": "override",
@@ -3127,7 +3130,7 @@
   },
   {
     "id": "com.android.backupconfirm",
-    "seen_on_model_count": 22,
+    "seen_on_model_count": 23,
     "kept_on_model_count": 2,
     "category": "preinstalled_app",
     "category_source": "heuristic",
@@ -3226,7 +3229,7 @@
   },
   {
     "id": "com.android.camera2",
-    "seen_on_model_count": 16,
+    "seen_on_model_count": 17,
     "kept_on_model_count": 6,
     "category": "preinstalled_app",
     "category_source": "heuristic",
@@ -3237,8 +3240,8 @@
       "AOSP camera",
       "Camera, no camera on this box",
       "a box has no camera; the package only adds a permission surface",
-      "camera app; the set has no camera",
-      "crashes on open; no camera on this set"
+      "autofocus still works through Fengmi imaging without Camera2",
+      "camera app; the set has no camera"
     ]
   },
   {
@@ -3338,7 +3341,7 @@
   },
   {
     "id": "com.android.cts.ctsshim",
-    "seen_on_model_count": 22,
+    "seen_on_model_count": 24,
     "kept_on_model_count": 0,
     "category": "telemetry",
     "category_source": "heuristic",
@@ -3354,7 +3357,7 @@
   },
   {
     "id": "com.android.cts.priv.ctsshim",
-    "seen_on_model_count": 21,
+    "seen_on_model_count": 23,
     "kept_on_model_count": 0,
     "category": "preinstalled_app",
     "category_source": "heuristic",
@@ -3423,7 +3426,7 @@
   },
   {
     "id": "com.android.dynsystem",
-    "seen_on_model_count": 24,
+    "seen_on_model_count": 25,
     "kept_on_model_count": 5,
     "category": "preinstalled_app",
     "category_source": "heuristic",
@@ -3464,7 +3467,7 @@
   },
   {
     "id": "com.android.federatedcompute.services",
-    "seen_on_model_count": 81,
+    "seen_on_model_count": 85,
     "kept_on_model_count": 5,
     "category": "telemetry",
     "category_source": "override",
@@ -3498,7 +3501,7 @@
   },
   {
     "id": "com.android.health.connect.backuprestore",
-    "seen_on_model_count": 39,
+    "seen_on_model_count": 41,
     "kept_on_model_count": 4,
     "category": "preinstalled_app",
     "category_source": "heuristic",
@@ -3513,7 +3516,7 @@
   },
   {
     "id": "com.android.healthconnect.controller",
-    "seen_on_model_count": 38,
+    "seen_on_model_count": 40,
     "kept_on_model_count": 5,
     "category": "preinstalled_app",
     "category_source": "heuristic",
@@ -3528,7 +3531,7 @@
   },
   {
     "id": "com.android.hotspot2.osulogin",
-    "seen_on_model_count": 18,
+    "seen_on_model_count": 20,
     "kept_on_model_count": 3,
     "category": "preinstalled_app",
     "category_source": "heuristic",
@@ -3566,7 +3569,7 @@
   },
   {
     "id": "com.android.htmlviewer",
-    "seen_on_model_count": 28,
+    "seen_on_model_count": 29,
     "kept_on_model_count": 2,
     "category": "preinstalled_app",
     "category_source": "heuristic",
@@ -3745,7 +3748,7 @@
   },
   {
     "id": "com.android.ondevicepersonalization.services",
-    "seen_on_model_count": 84,
+    "seen_on_model_count": 88,
     "kept_on_model_count": 4,
     "category": "ads",
     "category_source": "override",
@@ -3795,7 +3798,7 @@
   },
   {
     "id": "com.android.printspooler",
-    "seen_on_model_count": 160,
+    "seen_on_model_count": 163,
     "kept_on_model_count": 6,
     "category": "preinstalled_app",
     "category_source": "override",
@@ -3834,7 +3837,7 @@
   },
   {
     "id": "com.android.providers.calendar",
-    "seen_on_model_count": 45,
+    "seen_on_model_count": 46,
     "kept_on_model_count": 5,
     "category": "preinstalled_app",
     "category_source": "heuristic",
@@ -4041,7 +4044,7 @@
   },
   {
     "id": "com.android.tv.feedbackconsent",
-    "seen_on_model_count": 108,
+    "seen_on_model_count": 111,
     "kept_on_model_count": 3,
     "category": "telemetry",
     "category_source": "override",
@@ -4094,7 +4097,7 @@
   },
   {
     "id": "com.android.wallpaperbackup",
-    "seen_on_model_count": 40,
+    "seen_on_model_count": 42,
     "kept_on_model_count": 5,
     "category": "preinstalled_app",
     "category_source": "heuristic",
@@ -4868,7 +4871,7 @@
   {
     "id": "com.audiocn.karaoke.global.micmanager",
     "seen_on_model_count": 3,
-    "kept_on_model_count": 2,
+    "kept_on_model_count": 3,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -5119,7 +5122,7 @@
   {
     "id": "com.cbsnews.ott",
     "seen_on_model_count": 1,
-    "kept_on_model_count": 0,
+    "kept_on_model_count": 1,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -5248,7 +5251,7 @@
   {
     "id": "com.cltv.fast",
     "seen_on_model_count": 10,
-    "kept_on_model_count": 11,
+    "kept_on_model_count": 12,
     "category": "telemetry",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -5388,7 +5391,7 @@
   },
   {
     "id": "com.coocaa.demonow.lightining",
-    "seen_on_model_count": 13,
+    "seen_on_model_count": 14,
     "kept_on_model_count": 0,
     "category": "preinstalled_app",
     "category_source": "heuristic",
@@ -5399,6 +5402,7 @@
       "\"Demo Now\" retail mode",
       "\"Demo Now\" retail mode, auto-starts from home",
       "\"Demo Now\" retail mode, boot receiver",
+      "DemoNow content player",
       "shop demo"
     ]
   },
@@ -5420,7 +5424,7 @@
   {
     "id": "com.coocaa.factory",
     "seen_on_model_count": 1,
-    "kept_on_model_count": 3,
+    "kept_on_model_count": 4,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -6476,7 +6480,7 @@
   {
     "id": "com.disney.disneyplus",
     "seen_on_model_count": 17,
-    "kept_on_model_count": 17,
+    "kept_on_model_count": 18,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -6903,7 +6907,7 @@
   {
     "id": "com.espn.score_center",
     "seen_on_model_count": 3,
-    "kept_on_model_count": 1,
+    "kept_on_model_count": 2,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -7075,7 +7079,7 @@
   },
   {
     "id": "com.fengmi.testsuite",
-    "seen_on_model_count": 1,
+    "seen_on_model_count": 2,
     "kept_on_model_count": 0,
     "category": "preinstalled_app",
     "category_source": "heuristic",
@@ -7456,7 +7460,7 @@
   {
     "id": "com.google.android.apps.mediashell",
     "seen_on_model_count": 56,
-    "kept_on_model_count": 107,
+    "kept_on_model_count": 108,
     "category": "preinstalled_app",
     "category_source": "override",
     "safe_to_disable": "caution",
@@ -7472,7 +7476,7 @@
   },
   {
     "id": "com.google.android.apps.nbu.smartconnect.tv",
-    "seen_on_model_count": 38,
+    "seen_on_model_count": 39,
     "kept_on_model_count": 5,
     "category": "telemetry",
     "category_source": "heuristic",
@@ -7542,7 +7546,7 @@
   {
     "id": "com.google.android.apps.tv.dreamx",
     "seen_on_model_count": 79,
-    "kept_on_model_count": 28,
+    "kept_on_model_count": 29,
     "category": "preinstalled_app",
     "category_source": "override",
     "safe_to_disable": "caution",
@@ -7558,7 +7562,7 @@
   },
   {
     "id": "com.google.android.apps.tv.launcherx",
-    "seen_on_model_count": 68,
+    "seen_on_model_count": 70,
     "kept_on_model_count": 37,
     "category": "system_risky",
     "category_source": "rule",
@@ -7593,8 +7597,8 @@
   },
   {
     "id": "com.google.android.backdrop",
-    "seen_on_model_count": 108,
-    "kept_on_model_count": 19,
+    "seen_on_model_count": 110,
+    "kept_on_model_count": 20,
     "category": "preinstalled_app",
     "category_source": "override",
     "safe_to_disable": "caution",
@@ -7623,7 +7627,7 @@
   },
   {
     "id": "com.google.android.boot.appsplashscreen",
-    "seen_on_model_count": 4,
+    "seen_on_model_count": 5,
     "kept_on_model_count": 0,
     "category": "telemetry",
     "category_source": "heuristic",
@@ -7631,7 +7635,8 @@
     "description": "Unverified",
     "excluded_reason": null,
     "upstream_notes": [
-      "Boot splash screen animator"
+      "Boot splash screen animator",
+      "boot app splash"
     ]
   },
   {
@@ -7669,7 +7674,7 @@
   },
   {
     "id": "com.google.android.feedback",
-    "seen_on_model_count": 394,
+    "seen_on_model_count": 402,
     "kept_on_model_count": 7,
     "category": "telemetry",
     "category_source": "override",
@@ -7760,8 +7765,8 @@
   },
   {
     "id": "com.google.android.katniss",
-    "seen_on_model_count": 146,
-    "kept_on_model_count": 115,
+    "seen_on_model_count": 148,
+    "kept_on_model_count": 119,
     "category": "preinstalled_app",
     "category_source": "override",
     "safe_to_disable": "caution",
@@ -7778,7 +7783,7 @@
   {
     "id": "com.google.android.leanbacklauncher",
     "seen_on_model_count": 11,
-    "kept_on_model_count": 6,
+    "kept_on_model_count": 7,
     "category": "system_risky",
     "category_source": "rule",
     "safe_to_disable": "no",
@@ -7788,7 +7793,7 @@
   },
   {
     "id": "com.google.android.leanbacklauncher.partnercustomizer",
-    "seen_on_model_count": 23,
+    "seen_on_model_count": 24,
     "kept_on_model_count": 9,
     "category": "ads",
     "category_source": "heuristic",
@@ -7818,7 +7823,7 @@
   },
   {
     "id": "com.google.android.leanbacklauncher.recommendations",
-    "seen_on_model_count": 48,
+    "seen_on_model_count": 49,
     "kept_on_model_count": 1,
     "category": "ads",
     "category_source": "override",
@@ -7836,7 +7841,7 @@
   {
     "id": "com.google.android.marvin.talkback",
     "seen_on_model_count": 97,
-    "kept_on_model_count": 30,
+    "kept_on_model_count": 32,
     "category": "preinstalled_app",
     "category_source": "override",
     "safe_to_disable": "caution",
@@ -7880,7 +7885,7 @@
   },
   {
     "id": "com.google.android.onetimeinitializer",
-    "seen_on_model_count": 87,
+    "seen_on_model_count": 88,
     "kept_on_model_count": 7,
     "category": "preinstalled_app",
     "category_source": "override",
@@ -7897,7 +7902,7 @@
   },
   {
     "id": "com.google.android.partnersetup",
-    "seen_on_model_count": 201,
+    "seen_on_model_count": 206,
     "kept_on_model_count": 18,
     "category": "telemetry",
     "category_source": "override",
@@ -7914,8 +7919,8 @@
   },
   {
     "id": "com.google.android.play.games",
-    "seen_on_model_count": 307,
-    "kept_on_model_count": 33,
+    "seen_on_model_count": 313,
+    "kept_on_model_count": 34,
     "category": "preinstalled_app",
     "category_source": "override",
     "safe_to_disable": "yes",
@@ -7943,7 +7948,7 @@
   {
     "id": "com.google.android.speech.pumpkin",
     "seen_on_model_count": 24,
-    "kept_on_model_count": 12,
+    "kept_on_model_count": 13,
     "category": "ads",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -7989,7 +7994,7 @@
   },
   {
     "id": "com.google.android.syncadapters.calendar",
-    "seen_on_model_count": 163,
+    "seen_on_model_count": 168,
     "kept_on_model_count": 16,
     "category": "preinstalled_app",
     "category_source": "override",
@@ -8021,7 +8026,7 @@
   {
     "id": "com.google.android.tts",
     "seen_on_model_count": 43,
-    "kept_on_model_count": 16,
+    "kept_on_model_count": 17,
     "category": "preinstalled_app",
     "category_source": "override",
     "safe_to_disable": "caution",
@@ -8037,8 +8042,8 @@
   },
   {
     "id": "com.google.android.tungsten.setupwraith",
-    "seen_on_model_count": 181,
-    "kept_on_model_count": 50,
+    "seen_on_model_count": 183,
+    "kept_on_model_count": 51,
     "category": "system_risky",
     "category_source": "rule",
     "safe_to_disable": "no",
@@ -8093,7 +8098,7 @@
   },
   {
     "id": "com.google.android.tv.bugreportsender",
-    "seen_on_model_count": 75,
+    "seen_on_model_count": 76,
     "kept_on_model_count": 1,
     "category": "telemetry",
     "category_source": "override",
@@ -8164,8 +8169,8 @@
   },
   {
     "id": "com.google.android.tvlauncher",
-    "seen_on_model_count": 51,
-    "kept_on_model_count": 49,
+    "seen_on_model_count": 52,
+    "kept_on_model_count": 50,
     "category": "system_risky",
     "category_source": "rule",
     "safe_to_disable": "no",
@@ -8175,7 +8180,7 @@
   },
   {
     "id": "com.google.android.tvrecommendations",
-    "seen_on_model_count": 195,
+    "seen_on_model_count": 200,
     "kept_on_model_count": 13,
     "category": "ads",
     "category_source": "override",
@@ -8221,7 +8226,7 @@
   {
     "id": "com.google.android.videos",
     "seen_on_model_count": 209,
-    "kept_on_model_count": 40,
+    "kept_on_model_count": 43,
     "category": "preinstalled_app",
     "category_source": "override",
     "safe_to_disable": "caution",
@@ -8251,7 +8256,7 @@
   {
     "id": "com.google.android.youtube.tv",
     "seen_on_model_count": 21,
-    "kept_on_model_count": 37,
+    "kept_on_model_count": 39,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -8281,7 +8286,7 @@
   {
     "id": "com.google.android.youtube.tvmusic",
     "seen_on_model_count": 166,
-    "kept_on_model_count": 71,
+    "kept_on_model_count": 76,
     "category": "preinstalled_app",
     "category_source": "override",
     "safe_to_disable": "caution",
@@ -8752,7 +8757,7 @@
   {
     "id": "com.haystack.android",
     "seen_on_model_count": 2,
-    "kept_on_model_count": 5,
+    "kept_on_model_count": 6,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -10100,7 +10105,7 @@
   },
   {
     "id": "com.homwee.aipont",
-    "seen_on_model_count": 10,
+    "seen_on_model_count": 11,
     "kept_on_model_count": 0,
     "category": "telemetry",
     "category_source": "heuristic",
@@ -10173,7 +10178,7 @@
   },
   {
     "id": "com.homwee.help",
-    "seen_on_model_count": 22,
+    "seen_on_model_count": 23,
     "kept_on_model_count": 0,
     "category": "preinstalled_app",
     "category_source": "heuristic",
@@ -10231,7 +10236,7 @@
   {
     "id": "com.homwee.mmp.screenshare",
     "seen_on_model_count": 6,
-    "kept_on_model_count": 11,
+    "kept_on_model_count": 12,
     "category": "ads",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -10258,7 +10263,7 @@
   },
   {
     "id": "com.homwee.store",
-    "seen_on_model_count": 22,
+    "seen_on_model_count": 23,
     "kept_on_model_count": 0,
     "category": "preinstalled_app",
     "category_source": "heuristic",
@@ -10275,7 +10280,7 @@
   },
   {
     "id": "com.homwee.upgrade",
-    "seen_on_model_count": 6,
+    "seen_on_model_count": 7,
     "kept_on_model_count": 6,
     "category": "preinstalled_app",
     "category_source": "heuristic",
@@ -10284,10 +10289,10 @@
     "excluded_reason": null,
     "upstream_notes": [
       "vendor app updater, not the firmware; the Play Store still updates apps",
+      "vendor app updater; the Play Store still updates apps",
       "re-enable to check for RCA firmware",
       "vendor app updater (the firmware one, com.homwee.dmt.upgrade, is kept); the Play Store still updates apps",
-      "vendor app updater, not firmware",
-      "vendor app updater; the Play Store still updates apps"
+      "vendor app updater, not firmware"
     ]
   },
   {
@@ -10804,7 +10809,7 @@
   {
     "id": "com.instagram.airwave",
     "seen_on_model_count": 3,
-    "kept_on_model_count": 2,
+    "kept_on_model_count": 3,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -11650,7 +11655,7 @@
   {
     "id": "com.loostone.tuning",
     "seen_on_model_count": 1,
-    "kept_on_model_count": 1,
+    "kept_on_model_count": 2,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -11862,7 +11867,7 @@
   {
     "id": "com.mediatek.dialservice",
     "seen_on_model_count": 2,
-    "kept_on_model_count": 3,
+    "kept_on_model_count": 4,
     "category": "ads",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -11937,7 +11942,7 @@
   {
     "id": "com.mediatek.miracast",
     "seen_on_model_count": 1,
-    "kept_on_model_count": 2,
+    "kept_on_model_count": 3,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -12060,7 +12065,7 @@
   },
   {
     "id": "com.mediatek.tv.launcher.partner",
-    "seen_on_model_count": 5,
+    "seen_on_model_count": 6,
     "kept_on_model_count": 1,
     "category": "telemetry",
     "category_source": "heuristic",
@@ -12071,6 +12076,7 @@
       "partner rows on the stock home",
       "MediaTek leanback launcher partner sponsored rows injector",
       "partner content rows for the stock launcher",
+      "partner rows for the stock home",
       "partner rows for the stock launcher"
     ]
   },
@@ -12087,7 +12093,7 @@
   },
   {
     "id": "com.mediatek.tv.retaildemo",
-    "seen_on_model_count": 8,
+    "seen_on_model_count": 9,
     "kept_on_model_count": 0,
     "category": "telemetry",
     "category_source": "heuristic",
@@ -12104,7 +12110,7 @@
   {
     "id": "com.mediatek.tv.systemupdater",
     "seen_on_model_count": 2,
-    "kept_on_model_count": 1,
+    "kept_on_model_count": 2,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -12128,7 +12134,7 @@
   {
     "id": "com.mediatek.wwtv.mediaplayer",
     "seen_on_model_count": 6,
-    "kept_on_model_count": 18,
+    "kept_on_model_count": 19,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -12816,7 +12822,7 @@
   },
   {
     "id": "com.mstar.android.tv.disclaimercustomization",
-    "seen_on_model_count": 58,
+    "seen_on_model_count": 61,
     "kept_on_model_count": 6,
     "category": "preinstalled_app",
     "category_source": "override",
@@ -12827,8 +12833,8 @@
       "disclaimer screen used only by first-run setup",
       "retail legal-disclaimer dialogs",
       "setup-only disclaimer screen",
-      "vendor disclaimer screen",
-      "disclaimer popups"
+      "disclaimer popups",
+      "vendor disclaimer screen"
     ]
   },
   {
@@ -13116,8 +13122,8 @@
   },
   {
     "id": "com.netflix.ninja",
-    "seen_on_model_count": 33,
-    "kept_on_model_count": 63,
+    "seen_on_model_count": 34,
+    "kept_on_model_count": 64,
     "category": "preinstalled_app",
     "category_source": "override",
     "safe_to_disable": "caution",
@@ -13144,7 +13150,7 @@
   },
   {
     "id": "com.netflix.tokenmanager",
-    "seen_on_model_count": 8,
+    "seen_on_model_count": 9,
     "kept_on_model_count": 19,
     "category": "preinstalled_app",
     "category_source": "heuristic",
@@ -13259,7 +13265,7 @@
   {
     "id": "com.nousguide.android.rbtv",
     "seen_on_model_count": 7,
-    "kept_on_model_count": 0,
+    "kept_on_model_count": 2,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -15126,7 +15132,7 @@
   },
   {
     "id": "com.smartdevice.aftersale",
-    "seen_on_model_count": 17,
+    "seen_on_model_count": 19,
     "kept_on_model_count": 0,
     "category": "telemetry",
     "category_source": "heuristic",
@@ -15143,7 +15149,7 @@
   },
   {
     "id": "com.smartdevice.common.demonow",
-    "seen_on_model_count": 5,
+    "seen_on_model_count": 6,
     "kept_on_model_count": 0,
     "category": "preinstalled_app",
     "category_source": "heuristic",
@@ -15152,12 +15158,13 @@
     "excluded_reason": null,
     "upstream_notes": [
       "\"Demo Now\" store demo app",
+      "\"Demo Now\" shop demo",
       "In-store retail demo"
     ]
   },
   {
     "id": "com.smartdevice.dailymanage",
-    "seen_on_model_count": 13,
+    "seen_on_model_count": 14,
     "kept_on_model_count": 1,
     "category": "telemetry",
     "category_source": "heuristic",
@@ -15169,13 +15176,13 @@
       "\"Daily Manage\" boot service, no documented purpose",
       "\"Daily Manage\" boot service, no documented purpose (like 24NA)",
       "\"TV Guard\" boot service, no documented purpose",
-      "background service started at boot"
+      "DailyManage app and boot receiver"
     ]
   },
   {
     "id": "com.smartdevice.dailyshortcut",
     "seen_on_model_count": 1,
-    "kept_on_model_count": 9,
+    "kept_on_model_count": 11,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -15200,7 +15207,7 @@
   {
     "id": "com.smartdevice.dtv.icast",
     "seen_on_model_count": 8,
-    "kept_on_model_count": 5,
+    "kept_on_model_count": 6,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -15231,14 +15238,16 @@
   },
   {
     "id": "com.smartdevice.factory",
-    "seen_on_model_count": 3,
+    "seen_on_model_count": 4,
     "kept_on_model_count": 2,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
     "description": "Unverified",
     "excluded_reason": null,
-    "upstream_notes": []
+    "upstream_notes": [
+      "factory service; never launch to inspect"
+    ]
   },
   {
     "id": "com.smartdevice.firewall",
@@ -15255,7 +15264,7 @@
   },
   {
     "id": "com.smartdevice.leanbacklauncher.customizer",
-    "seen_on_model_count": 25,
+    "seen_on_model_count": 28,
     "kept_on_model_count": 0,
     "category": "ads",
     "category_source": "heuristic",
@@ -15265,15 +15274,15 @@
     "upstream_notes": [
       "partner config that injects rows into the home screen",
       "partner rows and the \"Shop\" tab on the stock launcher",
+      "Skyworth partner rows on the stock home",
       "Skyworth's partner config for the stock launcher",
-      "injects rows into the stock home screen",
-      "partner config that injects ad rows into home screen"
+      "customizer for the stock launcher"
     ]
   },
   {
     "id": "com.smartdevice.myapp",
     "seen_on_model_count": 11,
-    "kept_on_model_count": 2,
+    "kept_on_model_count": 3,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -15289,7 +15298,7 @@
   },
   {
     "id": "com.smartdevice.recommendation",
-    "seen_on_model_count": 18,
+    "seen_on_model_count": 20,
     "kept_on_model_count": 1,
     "category": "ads",
     "category_source": "heuristic",
@@ -15300,13 +15309,13 @@
       "Coocaa recommendation rows; bundles Sensors Data analytics",
       "Coocaa recommendation rows and analytics",
       "\"Daily Play\" sponsored app + row (Coocaa data collector inside)",
-      "DailyPlay recommendations and mail notifications",
-      "DailyPlay: Skyworth recommendation rows (enabled out of the box here)"
+      "Coocaa recommendation rows",
+      "DailyPlay recommendations and mail notifications"
     ]
   },
   {
     "id": "com.smartdevice.recordactivation",
-    "seen_on_model_count": 11,
+    "seen_on_model_count": 13,
     "kept_on_model_count": 0,
     "category": "telemetry",
     "category_source": "heuristic",
@@ -15315,6 +15324,7 @@
     "excluded_reason": null,
     "upstream_notes": [
       "records first activation",
+      "RecordActivation app",
       "records first activation, phones home on boot",
       "records first activation; boot + network receivers"
     ]
@@ -17384,7 +17394,7 @@
   {
     "id": "com.spotify.tv.android",
     "seen_on_model_count": 12,
-    "kept_on_model_count": 11,
+    "kept_on_model_count": 12,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -18504,8 +18514,8 @@
   },
   {
     "id": "com.tcl.suspension",
-    "seen_on_model_count": 4,
-    "kept_on_model_count": 19,
+    "seen_on_model_count": 3,
+    "kept_on_model_count": 20,
     "category": "ads",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -18513,8 +18523,7 @@
     "excluded_reason": null,
     "upstream_notes": [
       "Quick Panel",
-      "Quick Panel; the remote's Input key stops working, use the",
-      "private-listening feature; not used"
+      "Quick Panel; the remote's Input key stops working, use the"
     ]
   },
   {
@@ -19034,7 +19043,7 @@
   {
     "id": "com.ted.android.tv",
     "seen_on_model_count": 11,
-    "kept_on_model_count": 1,
+    "kept_on_model_count": 2,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -19192,7 +19201,7 @@
   {
     "id": "com.tianci.localmedia",
     "seen_on_model_count": 3,
-    "kept_on_model_count": 6,
+    "kept_on_model_count": 7,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -19621,7 +19630,7 @@
   },
   {
     "id": "com.vestel.tv.eib",
-    "seen_on_model_count": 3,
+    "seen_on_model_count": 4,
     "kept_on_model_count": 1,
     "category": "telemetry",
     "category_source": "heuristic",
@@ -19629,13 +19638,14 @@
     "description": "Unverified",
     "excluded_reason": null,
     "upstream_notes": [
+      "E-User Manual (E-Benutzerhandbuch)",
       "E-User Manual viewer: one activity, no services or receivers",
       "the on-screen e-manual (its label was confirmed on screen)"
     ]
   },
   {
     "id": "com.vestel.tv.speedup",
-    "seen_on_model_count": 7,
+    "seen_on_model_count": 8,
     "kept_on_model_count": 0,
     "category": "telemetry",
     "category_source": "heuristic",
@@ -19649,7 +19659,7 @@
   },
   {
     "id": "com.vestel.vestelreporter",
-    "seen_on_model_count": 9,
+    "seen_on_model_count": 10,
     "kept_on_model_count": 0,
     "category": "telemetry",
     "category_source": "heuristic",
@@ -22330,7 +22340,7 @@
   },
   {
     "id": "fusion.android.tv.demo",
-    "seen_on_model_count": 89,
+    "seen_on_model_count": 92,
     "kept_on_model_count": 23,
     "category": "preinstalled_app",
     "category_source": "override",
@@ -22632,6 +22642,19 @@
     "excluded_reason": null,
     "upstream_notes": [
       "AQUOS City content portal"
+    ]
+  },
+  {
+    "id": "jp.co.sharp.av.android.asia.epoplauncher",
+    "seen_on_model_count": 1,
+    "kept_on_model_count": 0,
+    "category": "preinstalled_app",
+    "category_source": "heuristic",
+    "safe_to_disable": "caution",
+    "description": "Unverified",
+    "excluded_reason": null,
+    "upstream_notes": [
+      "Sharp retail e-POP store-display launcher (/system_ext/app/SERD_EpopLauncher)"
     ]
   },
   {
@@ -22948,7 +22971,7 @@
   },
   {
     "id": "mediatek.factorymenu.ui",
-    "seen_on_model_count": 13,
+    "seen_on_model_count": 15,
     "kept_on_model_count": 11,
     "category": "preinstalled_app",
     "category_source": "heuristic",
@@ -22959,7 +22982,8 @@
       "factory menu: disabled, never launched",
       "MediaTek design/factory menu",
       "MediaTek factory menu UI",
-      "factory menu"
+      "factory menu",
+      "factory menu; never launch to inspect"
     ]
   },
   {
@@ -23408,7 +23432,7 @@
   {
     "id": "org.droidtv.ipcontrol",
     "seen_on_model_count": 4,
-    "kept_on_model_count": 0,
+    "kept_on_model_count": 1,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -24060,7 +24084,7 @@
   {
     "id": "org.droidtv.oemtabprovider",
     "seen_on_model_count": 2,
-    "kept_on_model_count": 0,
+    "kept_on_model_count": 1,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -24194,7 +24218,7 @@
   {
     "id": "org.liskovsoft.androidtv.rukeyboard",
     "seen_on_model_count": 1,
-    "kept_on_model_count": 6,
+    "kept_on_model_count": 7,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -24217,7 +24241,7 @@
   },
   {
     "id": "org.obs.mhegservice",
-    "seen_on_model_count": 4,
+    "seen_on_model_count": 5,
     "kept_on_model_count": 2,
     "category": "preinstalled_app",
     "category_source": "heuristic",
@@ -24225,10 +24249,10 @@
     "description": "Unverified",
     "excluded_reason": null,
     "upstream_notes": [
+      "UK MHEG interactive TV, unused with US ATSC",
       "MHEG-5, UK/Irish DTV",
       "UK MHEG interactive TV",
-      "UK MHEG interactive TV, not used in India",
-      "UK MHEG interactive TV, unused with US ATSC"
+      "UK MHEG interactive TV, not used in India"
     ]
   },
   {
@@ -24830,7 +24854,7 @@
   },
   {
     "id": "tv.anoki.acr.controller",
-    "seen_on_model_count": 19,
+    "seen_on_model_count": 20,
     "kept_on_model_count": 0,
     "category": "telemetry",
     "category_source": "heuristic",
@@ -24848,7 +24872,7 @@
   {
     "id": "tv.arte.plus7",
     "seen_on_model_count": 2,
-    "kept_on_model_count": 2,
+    "kept_on_model_count": 3,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -24996,7 +25020,7 @@
   },
   {
     "id": "tv.mopa.ginga",
-    "seen_on_model_count": 7,
+    "seen_on_model_count": 8,
     "kept_on_model_count": 7,
     "category": "preinstalled_app",
     "category_source": "heuristic",
@@ -25005,8 +25029,8 @@
     "excluded_reason": null,
     "upstream_notes": [
       "Brazilian Ginga interactive TV, not used in India",
-      "Brazilian Ginga interactive TV",
       "Brazilian Ginga interactive TV, unused with US ATSC",
+      "Brazilian Ginga interactive TV",
       "Ginga interactive TV middleware (Brazil)",
       "Ginga, Brazilian DTV"
     ]
