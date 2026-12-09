@@ -232,7 +232,7 @@
   {
     "slug": "haier",
     "display_name": "Haier",
-    "model_count": 8
+    "model_count": 9
   },
   {
     "slug": "hikeen",
@@ -252,7 +252,7 @@
   {
     "slug": "homatics",
     "display_name": "Homatics",
-    "model_count": 1
+    "model_count": 2
   },
   {
     "slug": "home",
@@ -303,6 +303,11 @@
     "slug": "jvc",
     "display_name": "JVC",
     "model_count": 8
+  },
+  {
+    "slug": "kagis",
+    "display_name": "KAGIS",
+    "model_count": 1
   },
   {
     "slug": "kalley",
@@ -577,7 +582,7 @@
   {
     "slug": "sony",
     "display_name": "Sony",
-    "model_count": 53
+    "model_count": 54
   },
   {
     "slug": "stellamore",
@@ -607,7 +612,7 @@
   {
     "slug": "tcl",
     "display_name": "TCL",
-    "model_count": 94
+    "model_count": 95
   },
   {
     "slug": "td-systems",
