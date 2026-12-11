@@ -232,7 +232,7 @@
   {
     "slug": "haier",
     "display_name": "Haier",
-    "model_count": 9
+    "model_count": 10
   },
   {
     "slug": "hikeen",
@@ -322,7 +322,7 @@
   {
     "slug": "kivi",
     "display_name": "KIVI",
-    "model_count": 1
+    "model_count": 2
   },
   {
     "slug": "kodak",
@@ -527,7 +527,7 @@
   {
     "slug": "rocktek",
     "display_name": "RockTek",
-    "model_count": 3
+    "model_count": 4
   },
   {
     "slug": "salora",
@@ -552,7 +552,7 @@
   {
     "slug": "sber",
     "display_name": "Sber",
-    "model_count": 2
+    "model_count": 3
   },
   {
     "slug": "seleco",
@@ -607,6 +607,11 @@
   {
     "slug": "supersonic",
     "display_name": "Supersonic",
+    "model_count": 1
+  },
+  {
+    "slug": "tanix",
+    "display_name": "Tanix",
     "model_count": 1
   },
   {
@@ -717,7 +722,7 @@
   {
     "slug": "wanbo",
     "display_name": "Wanbo",
-    "model_count": 1
+    "model_count": 2
   },
   {
     "slug": "wimius",

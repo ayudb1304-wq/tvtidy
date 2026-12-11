@@ -1,46 +1,14 @@
 {
-  "from_commit": "65397b9bf05da6f33154af22911903c77cd23034",
-  "to_commit": "e48b61303a96f5b1af30b9b879355d3d8863c72a",
+  "from_commit": "e48b61303a96f5b1af30b9b879355d3d8863c72a",
+  "to_commit": "e63c72080a417a129c555c1c275c7c733bf718ac",
   "models_added": [
-    "haier-h75s5ug",
-    "homatics-box-r-4k-plus",
-    "kagis-4k-android-tv-yeongdeungpo",
-    "sony-kd-43x8200e",
-    "tcl-85qm7k-google-tv"
+    "haier-oled-tv-ae",
+    "kivi-65u710kb",
+    "rocktek-g2-next",
+    "sber-salute-tv-t5d",
+    "tanix-tx6s",
+    "wanbo-vali-1-pro"
   ],
   "models_removed": [],
-  "packages_changed": [
-    {
-      "slug": "google-tv-streamer-4k-kirkwood",
-      "added": [
-        "com.google.android.audioproxy"
-      ],
-      "removed": []
-    },
-    {
-      "slug": "sony-kd-55x8000c",
-      "added": [],
-      "removed": [
-        "com.sony.huey.dlna.module",
-        "com.sony.huey.dlna.renderersettings",
-        "com.sonyericsson.dlna",
-        "com.sonyericsson.dlna.dtcpplayer"
-      ]
-    },
-    {
-      "slug": "xgimi-mogo-2",
-      "added": [
-        "com.android.printspooler",
-        "com.google.android.marvin.talkback",
-        "com.google.android.onetimeinitializer",
-        "com.google.android.partnersetup",
-        "com.google.android.play.games",
-        "com.google.android.syncadapters.calendar",
-        "com.xgimi.atvwifiverify",
-        "com.xgimi.burnin",
-        "com.xgimi.minitvfactory"
-      ],
-      "removed": []
-    }
-  ]
+  "packages_changed": []
 }
