@@ -1,14 +1,7 @@
 {
-  "from_commit": "e48b61303a96f5b1af30b9b879355d3d8863c72a",
-  "to_commit": "e63c72080a417a129c555c1c275c7c733bf718ac",
-  "models_added": [
-    "haier-oled-tv-ae",
-    "kivi-65u710kb",
-    "rocktek-g2-next",
-    "sber-salute-tv-t5d",
-    "tanix-tx6s",
-    "wanbo-vali-1-pro"
-  ],
+  "from_commit": "e63c72080a417a129c555c1c275c7c733bf718ac",
+  "to_commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9",
+  "models_added": [],
   "models_removed": [],
   "packages_changed": []
 }
