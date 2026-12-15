@@ -1,7 +1,9 @@
 {
-  "from_commit": "e63c72080a417a129c555c1c275c7c733bf718ac",
-  "to_commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9",
-  "models_added": [],
+  "from_commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9",
+  "to_commit": "30b33f18004ff56db85a6c015cdfa75e6cf711fd",
+  "models_added": [
+    "haier-s4-50"
+  ],
   "models_removed": [],
   "packages_changed": []
 }

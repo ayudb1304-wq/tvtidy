@@ -244,15 +244,16 @@
   },
   {
     "id": "android.autoinstalls.config.haier.hanyang",
-    "seen_on_model_count": 3,
+    "seen_on_model_count": 4,
     "kept_on_model_count": 0,
-    "category": "ads",
+    "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
     "description": "Unverified",
     "excluded_reason": null,
     "upstream_notes": [
-      "Haier auto-install stub"
+      "Haier auto-install stub",
+      "Haier partner auto-install stub"
     ]
   },
   {
@@ -1345,7 +1346,7 @@
   {
     "id": "com.amazon.amazonvideo.livingroom",
     "seen_on_model_count": 68,
-    "kept_on_model_count": 75,
+    "kept_on_model_count": 76,
     "category": "preinstalled_app",
     "category_source": "override",
     "safe_to_disable": "caution",
@@ -3127,7 +3128,7 @@
   },
   {
     "id": "com.android.adservices.api",
-    "seen_on_model_count": 100,
+    "seen_on_model_count": 101,
     "kept_on_model_count": 7,
     "category": "ads",
     "category_source": "override",
@@ -3508,7 +3509,7 @@
   },
   {
     "id": "com.android.federatedcompute.services",
-    "seen_on_model_count": 89,
+    "seen_on_model_count": 90,
     "kept_on_model_count": 5,
     "category": "telemetry",
     "category_source": "override",
@@ -3519,8 +3520,8 @@
       "federated learning for the above",
       "federated ad/usage learning",
       "federated learning",
-      "(third unit)",
-      "Federated Compute background processor"
+      "federated learning for ad personalisation",
+      "(third unit)"
     ]
   },
   {
@@ -3789,7 +3790,7 @@
   },
   {
     "id": "com.android.ondevicepersonalization.services",
-    "seen_on_model_count": 92,
+    "seen_on_model_count": 93,
     "kept_on_model_count": 4,
     "category": "ads",
     "category_source": "override",
@@ -4096,7 +4097,7 @@
   },
   {
     "id": "com.android.tv.feedbackconsent",
-    "seen_on_model_count": 115,
+    "seen_on_model_count": 116,
     "kept_on_model_count": 3,
     "category": "telemetry",
     "category_source": "override",
@@ -4905,7 +4906,7 @@
   {
     "id": "com.at.factory.factorymanager",
     "seen_on_model_count": 6,
-    "kept_on_model_count": 1,
+    "kept_on_model_count": 2,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -5314,7 +5315,7 @@
   {
     "id": "com.cltv.fast",
     "seen_on_model_count": 11,
-    "kept_on_model_count": 12,
+    "kept_on_model_count": 13,
     "category": "telemetry",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -5957,7 +5958,7 @@
   },
   {
     "id": "com.cvte.haier.tv.appmanager",
-    "seen_on_model_count": 3,
+    "seen_on_model_count": 4,
     "kept_on_model_count": 0,
     "category": "preinstalled_app",
     "category_source": "heuristic",
@@ -5965,6 +5966,7 @@
     "description": "Unverified",
     "excluded_reason": null,
     "upstream_notes": [
+      "Haier/CVTE app manager started at boot",
       "boot receiver that manages Haier apps",
       "boot receiver: re-enabled disabled apps at every boot until this was off",
       "re-enables disabled apps at boot"
@@ -7538,7 +7540,7 @@
   {
     "id": "com.google.android.apps.mediashell",
     "seen_on_model_count": 56,
-    "kept_on_model_count": 114,
+    "kept_on_model_count": 115,
     "category": "preinstalled_app",
     "category_source": "override",
     "safe_to_disable": "caution",
@@ -7700,7 +7702,7 @@
   },
   {
     "id": "com.google.android.backdrop",
-    "seen_on_model_count": 113,
+    "seen_on_model_count": 114,
     "kept_on_model_count": 21,
     "category": "preinstalled_app",
     "category_source": "override",
@@ -7793,7 +7795,7 @@
   },
   {
     "id": "com.google.android.feedback",
-    "seen_on_model_count": 412,
+    "seen_on_model_count": 413,
     "kept_on_model_count": 7,
     "category": "telemetry",
     "category_source": "override",
@@ -7885,7 +7887,7 @@
   {
     "id": "com.google.android.katniss",
     "seen_on_model_count": 149,
-    "kept_on_model_count": 125,
+    "kept_on_model_count": 129,
     "category": "preinstalled_app",
     "category_source": "override",
     "safe_to_disable": "caution",
@@ -8022,7 +8024,7 @@
   {
     "id": "com.google.android.partnersetup",
     "seen_on_model_count": 214,
-    "kept_on_model_count": 19,
+    "kept_on_model_count": 21,
     "category": "telemetry",
     "category_source": "override",
     "safe_to_disable": "yes",
@@ -8038,7 +8040,7 @@
   },
   {
     "id": "com.google.android.play.games",
-    "seen_on_model_count": 320,
+    "seen_on_model_count": 321,
     "kept_on_model_count": 37,
     "category": "preinstalled_app",
     "category_source": "override",
@@ -8067,7 +8069,7 @@
   {
     "id": "com.google.android.speech.pumpkin",
     "seen_on_model_count": 24,
-    "kept_on_model_count": 13,
+    "kept_on_model_count": 14,
     "category": "ads",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -8113,7 +8115,7 @@
   },
   {
     "id": "com.google.android.syncadapters.calendar",
-    "seen_on_model_count": 176,
+    "seen_on_model_count": 177,
     "kept_on_model_count": 20,
     "category": "preinstalled_app",
     "category_source": "override",
@@ -8162,7 +8164,7 @@
   {
     "id": "com.google.android.tungsten.setupwraith",
     "seen_on_model_count": 186,
-    "kept_on_model_count": 52,
+    "kept_on_model_count": 53,
     "category": "system_risky",
     "category_source": "rule",
     "safe_to_disable": "no",
@@ -8188,7 +8190,7 @@
   {
     "id": "com.google.android.tv.assistant",
     "seen_on_model_count": 37,
-    "kept_on_model_count": 11,
+    "kept_on_model_count": 12,
     "category": "preinstalled_app",
     "category_source": "override",
     "safe_to_disable": "caution",
@@ -8311,7 +8313,7 @@
   {
     "id": "com.google.android.tvrecommendations",
     "seen_on_model_count": 205,
-    "kept_on_model_count": 13,
+    "kept_on_model_count": 14,
     "category": "ads",
     "category_source": "override",
     "safe_to_disable": "caution",
@@ -8355,7 +8357,7 @@
   },
   {
     "id": "com.google.android.videos",
-    "seen_on_model_count": 211,
+    "seen_on_model_count": 212,
     "kept_on_model_count": 47,
     "category": "preinstalled_app",
     "category_source": "override",
@@ -8497,7 +8499,7 @@
   },
   {
     "id": "com.haier.apps",
-    "seen_on_model_count": 8,
+    "seen_on_model_count": 9,
     "kept_on_model_count": 2,
     "category": "ads",
     "category_source": "heuristic",
@@ -8514,7 +8516,7 @@
   },
   {
     "id": "com.haier.apps.evoSmart",
-    "seen_on_model_count": 3,
+    "seen_on_model_count": 4,
     "kept_on_model_count": 0,
     "category": "ads",
     "category_source": "heuristic",
@@ -8522,6 +8524,7 @@
     "description": "Unverified",
     "excluded_reason": null,
     "upstream_notes": [
+      "EVO local-apps catalogue; the remote's EVO button does nothing after this",
       "Evo remote-button receiver; comment out with ru.haier.evo if you use the Evo button; re-enabled at every boot",
       "store / partner promo"
     ]
@@ -8550,6 +8553,19 @@
     "excluded_reason": null,
     "upstream_notes": [
       "e-manual"
+    ]
+  },
+  {
+    "id": "com.haier.gamingbar",
+    "seen_on_model_count": 1,
+    "kept_on_model_count": 1,
+    "category": "preinstalled_app",
+    "category_source": "heuristic",
+    "safe_to_disable": "caution",
+    "description": "Unverified",
+    "excluded_reason": null,
+    "upstream_notes": [
+      "Gaming Bar overlay and its global key receivers; process still started at boot"
     ]
   },
   {
@@ -8787,7 +8803,7 @@
   },
   {
     "id": "com.haier.tvhousekeeper",
-    "seen_on_model_count": 9,
+    "seen_on_model_count": 10,
     "kept_on_model_count": 0,
     "category": "preinstalled_app",
     "category_source": "heuristic",
@@ -8796,8 +8812,8 @@
     "excluded_reason": null,
     "upstream_notes": [
       "\"TV housekeeper\" cleaner",
-      "\"TV Assistant\" cleaner (/product/app/TV_Assistant)",
       "\"TV housekeeper\" memory cleaner",
+      "\"TV Assistant\" cleaner (/product/app/TV_Assistant)",
       "TV housekeeper / cleaner"
     ]
   },
@@ -8873,7 +8889,7 @@
   },
   {
     "id": "com.haierubic.usmartdevice",
-    "seen_on_model_count": 10,
+    "seen_on_model_count": 11,
     "kept_on_model_count": 0,
     "category": "telemetry",
     "category_source": "heuristic",
@@ -8884,8 +8900,8 @@
       "Haier smart-device service",
       "Haier smart-device / IoT service",
       "Haier smart-device (hOn) service",
-      "Haier smart-device / IoT service, boot receiver",
-      "Haier smart-device / IoT service, unused by owner"
+      "Haier smart-device (hOn) service; process still started at boot, see above",
+      "Haier smart-device / IoT service, boot receiver"
     ]
   },
   {
@@ -9994,7 +10010,7 @@
   {
     "id": "com.hisense.tv.protector",
     "seen_on_model_count": 2,
-    "kept_on_model_count": 0,
+    "kept_on_model_count": 1,
     "category": "ads",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -11943,7 +11959,7 @@
   {
     "id": "com.mediatek.android.leanbacklauncher.partnercustomizer",
     "seen_on_model_count": 27,
-    "kept_on_model_count": 11,
+    "kept_on_model_count": 12,
     "category": "ads",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -12971,7 +12987,7 @@
   },
   {
     "id": "com.mstar.android.tv.disclaimercustomization",
-    "seen_on_model_count": 61,
+    "seen_on_model_count": 62,
     "kept_on_model_count": 7,
     "category": "preinstalled_app",
     "category_source": "override",
@@ -13275,7 +13291,7 @@
   {
     "id": "com.netflix.ninja",
     "seen_on_model_count": 34,
-    "kept_on_model_count": 72,
+    "kept_on_model_count": 73,
     "category": "preinstalled_app",
     "category_source": "override",
     "safe_to_disable": "caution",
@@ -16372,7 +16388,7 @@
   {
     "id": "com.sony.dtv.dialservice",
     "seen_on_model_count": 1,
-    "kept_on_model_count": 0,
+    "kept_on_model_count": 1,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -16869,7 +16885,7 @@
   {
     "id": "com.sony.dtv.recapp",
     "seen_on_model_count": 1,
-    "kept_on_model_count": 1,
+    "kept_on_model_count": 2,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -17051,7 +17067,7 @@
   {
     "id": "com.sony.dtv.smarthelp",
     "seen_on_model_count": 39,
-    "kept_on_model_count": 2,
+    "kept_on_model_count": 3,
     "category": "preinstalled_app",
     "category_source": "override",
     "safe_to_disable": "yes",
@@ -17068,7 +17084,7 @@
   {
     "id": "com.sony.dtv.smarthomesettings",
     "seen_on_model_count": 3,
-    "kept_on_model_count": 3,
+    "kept_on_model_count": 4,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -19854,7 +19870,7 @@
   {
     "id": "com.vewd.core.integration.dia",
     "seen_on_model_count": 9,
-    "kept_on_model_count": 3,
+    "kept_on_model_count": 4,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -22508,7 +22524,7 @@
   },
   {
     "id": "fusion.android.tv.demo",
-    "seen_on_model_count": 96,
+    "seen_on_model_count": 97,
     "kept_on_model_count": 23,
     "category": "preinstalled_app",
     "category_source": "override",
@@ -24521,7 +24537,7 @@
   },
   {
     "id": "ru.haier.evo",
-    "seen_on_model_count": 2,
+    "seen_on_model_count": 3,
     "kept_on_model_count": 0,
     "category": "preinstalled_app",
     "category_source": "heuristic",
@@ -24529,6 +24545,7 @@
     "description": "Unverified",
     "excluded_reason": null,
     "upstream_notes": [
+      "EVO home with AppMetrica, AppsFlyer and Firebase push; its Home accessibility service was not enabled",
       "Haier Evo (Russia): Yandex Ads, AppMetrica, Firebase push, claims HOME; re-enabled at every boot"
     ]
   },
@@ -25010,7 +25027,7 @@
   },
   {
     "id": "tv.anoki.acr.anokiacroptin",
-    "seen_on_model_count": 38,
+    "seen_on_model_count": 39,
     "kept_on_model_count": 0,
     "category": "telemetry",
     "category_source": "heuristic",
@@ -25021,8 +25038,8 @@
       "automatic content recognition",
       "Anoki ACR: recognises what is on screen",
       "Anoki ACR opt-in (content recognition)",
-      "/system/priv-app/AnokiAcrOptin",
-      "Anoki ACR (automatic content recognition)"
+      "Anoki ACR opt-in (the vendor ACR daemon is firmware and keeps running)",
+      "/system/priv-app/AnokiAcrOptin"
     ]
   },
   {
