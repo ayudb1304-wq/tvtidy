@@ -200,6 +200,17 @@
     ]
   },
   {
+    "id": "android.autoinstalls.config.dt.cz.sk.hy44g",
+    "seen_on_model_count": 1,
+    "kept_on_model_count": 0,
+    "category": "preinstalled_app",
+    "category_source": "heuristic",
+    "safe_to_disable": "caution",
+    "description": "Unverified",
+    "excluded_reason": null,
+    "upstream_notes": []
+  },
+  {
     "id": "android.autoinstalls.config.fomovie",
     "seen_on_model_count": 5,
     "kept_on_model_count": 0,
@@ -3427,7 +3438,7 @@
   },
   {
     "id": "com.android.dreams.basic",
-    "seen_on_model_count": 44,
+    "seen_on_model_count": 45,
     "kept_on_model_count": 5,
     "category": "preinstalled_app",
     "category_source": "heuristic",
@@ -3573,7 +3584,7 @@
   },
   {
     "id": "com.android.hotspot2.osulogin",
-    "seen_on_model_count": 22,
+    "seen_on_model_count": 23,
     "kept_on_model_count": 3,
     "category": "preinstalled_app",
     "category_source": "heuristic",
@@ -3663,7 +3674,7 @@
   },
   {
     "id": "com.android.managedprovisioning",
-    "seen_on_model_count": 10,
+    "seen_on_model_count": 11,
     "kept_on_model_count": 2,
     "category": "preinstalled_app",
     "category_source": "heuristic",
@@ -4048,7 +4059,7 @@
   },
   {
     "id": "com.android.statementservice",
-    "seen_on_model_count": 1,
+    "seen_on_model_count": 2,
     "kept_on_model_count": 1,
     "category": "preinstalled_app",
     "category_source": "heuristic",
@@ -4161,7 +4172,7 @@
   },
   {
     "id": "com.android.wallpaperbackup",
-    "seen_on_model_count": 43,
+    "seen_on_model_count": 44,
     "kept_on_model_count": 5,
     "category": "preinstalled_app",
     "category_source": "heuristic",
@@ -6560,7 +6571,7 @@
   {
     "id": "com.disney.disneyplus",
     "seen_on_model_count": 17,
-    "kept_on_model_count": 20,
+    "kept_on_model_count": 21,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -6866,7 +6877,7 @@
   },
   {
     "id": "com.electronic.manual",
-    "seen_on_model_count": 8,
+    "seen_on_model_count": 9,
     "kept_on_model_count": 0,
     "category": "preinstalled_app",
     "category_source": "heuristic",
@@ -6874,11 +6885,11 @@
     "description": "Unverified",
     "excluded_reason": null,
     "upstream_notes": [
+      "on-screen user manual",
       "Built-in electronic manual no longer available",
       "On-TV electronic manual",
       "On-screen user manual",
-      "e-manual",
-      "on-TV e-manual"
+      "e-manual"
     ]
   },
   {
@@ -7540,7 +7551,7 @@
   {
     "id": "com.google.android.apps.mediashell",
     "seen_on_model_count": 56,
-    "kept_on_model_count": 115,
+    "kept_on_model_count": 116,
     "category": "preinstalled_app",
     "category_source": "override",
     "safe_to_disable": "caution",
@@ -7703,7 +7714,7 @@
   {
     "id": "com.google.android.backdrop",
     "seen_on_model_count": 114,
-    "kept_on_model_count": 21,
+    "kept_on_model_count": 22,
     "category": "preinstalled_app",
     "category_source": "override",
     "safe_to_disable": "caution",
@@ -7795,7 +7806,7 @@
   },
   {
     "id": "com.google.android.feedback",
-    "seen_on_model_count": 413,
+    "seen_on_model_count": 414,
     "kept_on_model_count": 7,
     "category": "telemetry",
     "category_source": "override",
@@ -7887,7 +7898,7 @@
   {
     "id": "com.google.android.katniss",
     "seen_on_model_count": 149,
-    "kept_on_model_count": 129,
+    "kept_on_model_count": 130,
     "category": "preinstalled_app",
     "category_source": "override",
     "safe_to_disable": "caution",
@@ -8006,7 +8017,7 @@
   },
   {
     "id": "com.google.android.onetimeinitializer",
-    "seen_on_model_count": 93,
+    "seen_on_model_count": 94,
     "kept_on_model_count": 9,
     "category": "preinstalled_app",
     "category_source": "override",
@@ -8023,7 +8034,7 @@
   },
   {
     "id": "com.google.android.partnersetup",
-    "seen_on_model_count": 214,
+    "seen_on_model_count": 215,
     "kept_on_model_count": 21,
     "category": "telemetry",
     "category_source": "override",
@@ -8115,7 +8126,7 @@
   },
   {
     "id": "com.google.android.syncadapters.calendar",
-    "seen_on_model_count": 177,
+    "seen_on_model_count": 178,
     "kept_on_model_count": 20,
     "category": "preinstalled_app",
     "category_source": "override",
@@ -8163,7 +8174,7 @@
   },
   {
     "id": "com.google.android.tungsten.setupwraith",
-    "seen_on_model_count": 186,
+    "seen_on_model_count": 187,
     "kept_on_model_count": 53,
     "category": "system_risky",
     "category_source": "rule",
@@ -8261,7 +8272,7 @@
   {
     "id": "com.google.android.tv.remote.service",
     "seen_on_model_count": 23,
-    "kept_on_model_count": 73,
+    "kept_on_model_count": 74,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -8312,7 +8323,7 @@
   },
   {
     "id": "com.google.android.tvrecommendations",
-    "seen_on_model_count": 205,
+    "seen_on_model_count": 206,
     "kept_on_model_count": 14,
     "category": "ads",
     "category_source": "override",
@@ -8388,7 +8399,7 @@
   {
     "id": "com.google.android.youtube.tv",
     "seen_on_model_count": 22,
-    "kept_on_model_count": 40,
+    "kept_on_model_count": 41,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -8418,7 +8429,7 @@
   {
     "id": "com.google.android.youtube.tvmusic",
     "seen_on_model_count": 168,
-    "kept_on_model_count": 85,
+    "kept_on_model_count": 86,
     "category": "preinstalled_app",
     "category_source": "override",
     "safe_to_disable": "caution",
@@ -11693,7 +11704,7 @@
   },
   {
     "id": "com.ktc.serialport",
-    "seen_on_model_count": 3,
+    "seen_on_model_count": 4,
     "kept_on_model_count": 0,
     "category": "preinstalled_app",
     "category_source": "heuristic",
@@ -11701,12 +11712,13 @@
     "description": "Unverified",
     "excluded_reason": null,
     "upstream_notes": [
+      "KTC serial-port helper for the factory menu",
       "KTCAutoTest serial console, runs from boot"
     ]
   },
   {
     "id": "com.ktc.tv.factory",
-    "seen_on_model_count": 3,
+    "seen_on_model_count": 4,
     "kept_on_model_count": 0,
     "category": "preinstalled_app",
     "category_source": "heuristic",
@@ -11714,6 +11726,7 @@
     "description": "Unverified",
     "excluded_reason": null,
     "upstream_notes": [
+      "KTC factory app",
       "KtcFactoryKeyService, runs from boot"
     ]
   },
@@ -12257,7 +12270,7 @@
   },
   {
     "id": "com.mediatek.tv.retaildemo",
-    "seen_on_model_count": 9,
+    "seen_on_model_count": 10,
     "kept_on_model_count": 1,
     "category": "telemetry",
     "category_source": "heuristic",
@@ -12267,6 +12280,7 @@
     "upstream_notes": [
       "retail demo mode",
       "Retail store demo loop",
+      "retail demo loop",
       "store demo loop",
       "store/demo mode"
     ]
@@ -14808,7 +14822,7 @@
   },
   {
     "id": "com.sdt.customization",
-    "seen_on_model_count": 3,
+    "seen_on_model_count": 4,
     "kept_on_model_count": 0,
     "category": "telemetry",
     "category_source": "heuristic",
@@ -18117,7 +18131,7 @@
   },
   {
     "id": "com.tcl.esticker",
-    "seen_on_model_count": 85,
+    "seen_on_model_count": 86,
     "kept_on_model_count": 1,
     "category": "ads",
     "category_source": "override",
@@ -18149,7 +18163,7 @@
   },
   {
     "id": "com.tcl.exhibit",
-    "seen_on_model_count": 27,
+    "seen_on_model_count": 28,
     "kept_on_model_count": 4,
     "category": "preinstalled_app",
     "category_source": "heuristic",
@@ -18160,7 +18174,8 @@
       "store demo",
       "store demo mode",
       "retail demo",
-      "store demo mode switcher"
+      "store demo mode switcher",
+      "store exhibit/demo mode"
     ]
   },
   {
@@ -18374,7 +18389,7 @@
   },
   {
     "id": "com.tcl.logkit",
-    "seen_on_model_count": 42,
+    "seen_on_model_count": 43,
     "kept_on_model_count": 3,
     "category": "telemetry",
     "category_source": "override",
@@ -20457,7 +20472,7 @@
   {
     "id": "com.wbd.stream",
     "seen_on_model_count": 10,
-    "kept_on_model_count": 11,
+    "kept_on_model_count": 12,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
@@ -23090,14 +23105,16 @@
   },
   {
     "id": "ktc.factorymenu.ui",
-    "seen_on_model_count": 2,
+    "seen_on_model_count": 3,
     "kept_on_model_count": 0,
     "category": "preinstalled_app",
     "category_source": "heuristic",
     "safe_to_disable": "caution",
     "description": "Unverified",
     "excluded_reason": null,
-    "upstream_notes": []
+    "upstream_notes": [
+      "KTC factory menu"
+    ]
   },
   {
     "id": "limehd.ru.ctv",
@@ -23156,7 +23173,7 @@
   },
   {
     "id": "mediatek.factorymenu.ui",
-    "seen_on_model_count": 16,
+    "seen_on_model_count": 17,
     "kept_on_model_count": 11,
     "category": "preinstalled_app",
     "category_source": "heuristic",
@@ -23166,9 +23183,9 @@
     "upstream_notes": [
       "factory menu: disabled, never launched",
       "MediaTek design/factory menu",
+      "MediaTek factory menu",
       "MediaTek factory menu UI",
-      "factory menu",
-      "factory menu; never launch it"
+      "factory menu"
     ]
   },
   {
@@ -25027,7 +25044,7 @@
   },
   {
     "id": "tv.anoki.acr.anokiacroptin",
-    "seen_on_model_count": 39,
+    "seen_on_model_count": 40,
     "kept_on_model_count": 0,
     "category": "telemetry",
     "category_source": "heuristic",

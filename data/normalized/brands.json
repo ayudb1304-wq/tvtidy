@@ -102,7 +102,7 @@
   {
     "slug": "challenger",
     "display_name": "Challenger",
-    "model_count": 2
+    "model_count": 3
   },
   {
     "slug": "chihi",
@@ -610,6 +610,11 @@
     "model_count": 1
   },
   {
+    "slug": "t-mobile",
+    "display_name": "T-Mobile",
+    "model_count": 1
+  },
+  {
     "slug": "tanix",
     "display_name": "Tanix",
     "model_count": 1
@@ -617,7 +622,7 @@
   {
     "slug": "tcl",
     "display_name": "TCL",
-    "model_count": 95
+    "model_count": 96
   },
   {
     "slug": "td-systems",

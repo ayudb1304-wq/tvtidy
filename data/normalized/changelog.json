@@ -1,8 +1,10 @@
 {
-  "from_commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9",
-  "to_commit": "30b33f18004ff56db85a6c015cdfa75e6cf711fd",
+  "from_commit": "30b33f18004ff56db85a6c015cdfa75e6cf711fd",
+  "to_commit": "2dddc26058c59f5b308a4064d20b17be1346b105",
   "models_added": [
-    "haier-s4-50"
+    "challenger-qled-50kg190",
+    "t-mobile-hy44g",
+    "tcl-t6d"
   ],
   "models_removed": [],
   "packages_changed": []
