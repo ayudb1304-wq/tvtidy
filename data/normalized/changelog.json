@@ -1,11 +1,7 @@
 {
-  "from_commit": "30b33f18004ff56db85a6c015cdfa75e6cf711fd",
-  "to_commit": "2dddc26058c59f5b308a4064d20b17be1346b105",
-  "models_added": [
-    "challenger-qled-50kg190",
-    "t-mobile-hy44g",
-    "tcl-t6d"
-  ],
+  "from_commit": "2dddc26058c59f5b308a4064d20b17be1346b105",
+  "to_commit": "2e51b2920d3c1162cdc1cbbcb760ff745a34e29a",
+  "models_added": [],
   "models_removed": [],
   "packages_changed": []
 }
