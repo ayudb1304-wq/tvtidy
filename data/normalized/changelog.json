@@ -1,44 +1,7 @@
 {
-  "from_commit": "2e51b2920d3c1162cdc1cbbcb760ff745a34e29a",
-  "to_commit": "d91ee8b08864e39164218bc880ddebe323ac41c1",
-  "models_added": [
-    "caixun-apollo-premium-4k",
-    "continental-edison-celed43sauhd24b3",
-    "hisense-hismart-4k-atv4-xinhaoshan",
-    "homatics-dongle-r-4k",
-    "philips-32e1s5900",
-    "philips-4k-a1-funai",
-    "realme-rmv2001",
-    "sharp-4t-m60q6ca",
-    "snowa-55ssd-r2vm3",
-    "tcl-40s330"
-  ],
+  "from_commit": "d91ee8b08864e39164218bc880ddebe323ac41c1",
+  "to_commit": "b329a1d756f80663e97d2de29ab593e5b81fff66",
+  "models_added": [],
   "models_removed": [],
-  "packages_changed": [
-    {
-      "slug": "coocaa-p9-projector",
-      "added": [
-        "com.android.backupconfirm",
-        "com.android.dreams.basic",
-        "com.android.printspooler",
-        "com.android.providers.calendar",
-        "com.android.providers.contacts",
-        "com.android.providers.userdictionary",
-        "com.android.sharedstoragebackup",
-        "com.coocaa.sky.ccapi",
-        "com.coocaa.theme_package_ccos_nine",
-        "com.google.android.leanbacklauncher.partnercustomizer",
-        "com.tianci.user",
-        "fusion.android.tv.demo"
-      ],
-      "removed": []
-    },
-    {
-      "slug": "sony-bravia-bf1",
-      "added": [
-        "com.sony.dtv.sonytab"
-      ],
-      "removed": []
-    }
-  ]
+  "packages_changed": []
 }
