@@ -90,6 +90,11 @@
     "model_count": 2
   },
   {
+    "slug": "caixun",
+    "display_name": "Caixun",
+    "model_count": 1
+  },
+  {
     "slug": "caxium",
     "display_name": "Caxium",
     "model_count": 1
@@ -122,7 +127,7 @@
   {
     "slug": "continental-edison",
     "display_name": "Continental Edison",
-    "model_count": 1
+    "model_count": 2
   },
   {
     "slug": "daewoo",
@@ -242,7 +247,7 @@
   {
     "slug": "hisense",
     "display_name": "Hisense",
-    "model_count": 21
+    "model_count": 22
   },
   {
     "slug": "hitachi",
@@ -252,7 +257,7 @@
   {
     "slug": "homatics",
     "display_name": "Homatics",
-    "model_count": 2
+    "model_count": 3
   },
   {
     "slug": "home",
@@ -477,7 +482,7 @@
   {
     "slug": "philips",
     "display_name": "Philips",
-    "model_count": 27
+    "model_count": 29
   },
   {
     "slug": "polytron",
@@ -512,7 +517,7 @@
   {
     "slug": "realme",
     "display_name": "realme",
-    "model_count": 1
+    "model_count": 2
   },
   {
     "slug": "redmi",
@@ -562,7 +567,7 @@
   {
     "slug": "sharp",
     "display_name": "SHARP",
-    "model_count": 12
+    "model_count": 13
   },
   {
     "slug": "siragon",
@@ -577,6 +582,11 @@
   {
     "slug": "smarttech",
     "display_name": "Smarttech",
+    "model_count": 1
+  },
+  {
+    "slug": "snowa",
+    "display_name": "Snowa",
     "model_count": 1
   },
   {
@@ -622,7 +632,7 @@
   {
     "slug": "tcl",
     "display_name": "TCL",
-    "model_count": 96
+    "model_count": 97
   },
   {
     "slug": "td-systems",
