@@ -632,7 +632,7 @@
   {
     "slug": "tcl",
     "display_name": "TCL",
-    "model_count": 97
+    "model_count": 98
   },
   {
     "slug": "td-systems",
@@ -642,6 +642,11 @@
   {
     "slug": "tele-system",
     "display_name": "Tele System",
+    "model_count": 1
+  },
+  {
+    "slug": "telia",
+    "display_name": "Telia",
     "model_count": 1
   },
   {
@@ -672,7 +677,7 @@
   {
     "slug": "toshiba",
     "display_name": "Toshiba",
-    "model_count": 6
+    "model_count": 7
   },
   {
     "slug": "turbo-x",

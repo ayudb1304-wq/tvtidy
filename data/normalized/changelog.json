@@ -1,7 +1,56 @@
 {
-  "from_commit": "d91ee8b08864e39164218bc880ddebe323ac41c1",
-  "to_commit": "b329a1d756f80663e97d2de29ab593e5b81fff66",
-  "models_added": [],
+  "from_commit": "b329a1d756f80663e97d2de29ab593e5b81fff66",
+  "to_commit": "eb7624ec0eaea2a2d255b114655594d25deb7d63",
+  "models_added": [
+    "tcl-projectorc1",
+    "telia-tv-sdmc-dv8919x",
+    "toshiba-55m550"
+  ],
   "models_removed": [],
-  "packages_changed": []
+  "packages_changed": [
+    {
+      "slug": "artel-cvte-mt5863",
+      "added": [
+        "com.apps.timeclock",
+        "com.creative.fastscreen.tv",
+        "uz.yangi.smart"
+      ],
+      "removed": []
+    },
+    {
+      "slug": "sharp-2k-eu",
+      "added": [],
+      "removed": [
+        "com.mediatek.android.leanbacklauncher.partnercustomizer"
+      ]
+    },
+    {
+      "slug": "sony-kd-43x8000g",
+      "added": [],
+      "removed": [
+        "com.mediatek.agent"
+      ]
+    },
+    {
+      "slug": "sony-kd-49x8000g-hk",
+      "added": [],
+      "removed": [
+        "com.mediatek.agent"
+      ]
+    },
+    {
+      "slug": "sony-xbr-x805g-sa",
+      "added": [],
+      "removed": [
+        "com.mediatek.agent"
+      ]
+    },
+    {
+      "slug": "vidda-mt9653",
+      "added": [],
+      "removed": [
+        "com.hisense.usbupgrade"
+      ]
+    }
+  ]
 }
