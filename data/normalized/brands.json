@@ -275,6 +275,11 @@
     "model_count": 1
   },
   {
+    "slug": "imc",
+    "display_name": "IMC",
+    "model_count": 1
+  },
+  {
     "slug": "impex",
     "display_name": "Impex",
     "model_count": 1
@@ -420,6 +425,11 @@
     "model_count": 2
   },
   {
+    "slug": "nobel",
+    "display_name": "NOBEL+",
+    "model_count": 1
+  },
+  {
     "slug": "noblex",
     "display_name": "Noblex",
     "model_count": 3
@@ -507,6 +517,11 @@
   {
     "slug": "prosonic",
     "display_name": "Prosonic",
+    "model_count": 1
+  },
+  {
+    "slug": "qilive",
+    "display_name": "Qilive",
     "model_count": 1
   },
   {
